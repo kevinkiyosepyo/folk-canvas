@@ -1,0 +1,6 @@
+.env
+folk.db
+chat.log
+__pycache__/
+*.pyc
+DEMO.md
